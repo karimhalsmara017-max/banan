@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>صالة الحلاقة والمنتجع - لوفينغ هومز</title>
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+
+body{
+margin:0;
+padding:0;
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+direction:rtl;
+background-color:#fdfaf5;
+color:#4a4a4a;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+.قسم{
+max-width:1000px;
+margin:20px auto;
+padding:20px;
+background:#ffffff;
+border-radius:15px;
+box-shadow:0 5px 15px rgba(0,0,0,0.05);
+flex:1;
+}
+
+.ظهور{
+opacity:0;
+transform:translateY(30px);
+transition:0.8s;
+}
+
+.ظهور.مفعل{
+opacity:1;
+transform:translateY(0);
+}
+
+.شبكة_المنتجع{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+margin-top:30px;
+}
+
+.عنصر_خدمة{
+border:1px solid #eee;
+border-radius:12px;
+overflow:hidden;
+background:#fff;
+transition:0.4s;
+}
+
+.عنصر_خدمة:hover{
+transform:scale(1.03);
+box-shadow:0 10px 20px rgba(0,0,0,0.1);
+}
+
+.عنصر_خدمة img{
+width:100%;
+height:200px;
+object-fit:cover;
+}
+.ايقونات_التذييل a{
+color:white;
+font-size:32px;
+margin:0 12px;
+transition:0.3s;
+}
+
+.ايقونات_التذييل a:hover{
+transform:scale(1.2);
+}
+</style>
+</head>
+<body>
+<header>
+<a href="index1.html">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\شعاري.png" alt="شعار" style="width:70px;position:absolute;right:20px;top:5px;cursor:pointer;" title="شعاري">
+</a>
+<h1>لوفينغ هومز (Loving Homes)</h1>
+<p>المكان الأمثل لراحة وصحة كلبك</p>
+
+<div style="margin-top:6px;">
+<button id="zoom200">200% تكبير</button>
+<button id="zoom150">150% تكبير</button>
+<button id="zoom100">100% افتراضي</button>
+</div>
+</header>
+
+<nav>
+<a href="index1.html">الصفحة الرئيسية</a>
+<a href="rooms2.html">الغرف والمرافق الداخلية</a>
+<a href="spa3.html">صالة الحلاقة والمنتجع</a>
+<a href="Services4.html">الخدمات البيطرية والتوصيل</a>
+<a href="Pastures5.html">المراعي والأنشطة الخارجية</a>
+<a href="Packages6.html">الحزم المقدمة</a>
+<a href="Custompa7.html">الحزم المخصصة</a>
+<a href="Contact8.html">الاتصال والمساعدة</a>
+</nav>
+
+<main class="قسم">
+
+<div class="شبكة_المنتجع">
+
+<div class="عنصر_خدمة ظهور">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\حلاقة وقص للكلاب.jpg">
+<div style="padding:15px;">
+<h3>قص وتصفيف احترافي</h3>
+<p>نستخدم أفضل التقنيات لضمان مظهر جذاب وراحة قصوى لأليفك.</p>
+</div>
+</div>
+
+<div class="عنصر_خدمة ظهور">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\اليفك.jpg">
+<div style="padding:15px;">
+<h3>حمام علاجي عطري</h3>
+<p>استخدام زيوت طبيعية وشامبو طبي مخصص لحماية الجلد والفراء.</p>
+</div>
+</div>
+
+<div class="عنصر_خدمة ظهور">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\الاسترخاء في الطبيعة.jpg">
+<div style="padding:15px;">
+<h3>جلسات تدليك واسترخاء</h3>
+<p>تخفيف التوتر العضلي وتحسين الدورة الدموية للكلاب النشطة.</p>
+</div>
+</div>
+
+</div>
+</main>
+
+<footer>
+<div class="ايقونات_التذييل">
+<a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/962000000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<p>© 2026 جميع الحقوق محفوظة - لوفينغ هومز</p>
+</footer>
+
+<script>
+
+document.getElementById("zoom200").addEventListener("click",function(){
+document.body.style.zoom="200%";
+});
+
+document.getElementById("zoom150").addEventListener("click",function(){
+document.body.style.zoom="150%";
+});
+
+document.getElementById("zoom100").addEventListener("click",function(){
+document.body.style.zoom="100%";
+});
+
+window.addEventListener('scroll',()=>{
+
+let ظهورات=document.querySelectorAll('.ظهور');
+
+for(let i=0;i<ظهورات.length;i++){
+
+let windowHeight=window.innerHeight;
+let revealTop=ظهورات[i].getBoundingClientRect().top;
+
+if(revealTop < windowHeight-150){
+ظهورات[i].classList.add('مفعل');
+}
+
+}
+
+});
+
+</script>
+
+</body>
+</html>

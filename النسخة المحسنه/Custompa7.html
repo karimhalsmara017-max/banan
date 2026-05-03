@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الحزم المخصصة - لوفينغ هومز</title>
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<style>
+body{
+margin:0;
+padding:0;
+font-family:'Segoe UI',Tahoma,Geneva,Verdana,sans-serif;
+direction:rtl;
+background-color:#fdfaf5;
+color:#4a4a4a;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+transition:0.3s;
+}
+.غلاف_المحتوى{
+flex:1;
+}
+.حاوية{
+max-width:800px;
+margin:20px auto 40px auto;
+padding:20px;
+background:#ffffff;
+border-radius:12px;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+text-align:center;
+}
+.معلومات_مخصصة{
+background:#fff8e1;
+padding:20px;
+border-radius:10px;
+border:1px dashed #ffb300;
+margin-bottom:20px;
+color:#4a4a4a;
+}
+.زر_اتصال{
+display:inline-block;
+background-color:#8d6e63;
+color:white;
+padding:12px 30px;
+border:none;
+border-radius:25px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+.زر_اتصال:hover{
+background-color:#6d4c41;
+}
+.ايقونات_التذييل{
+text-align:center;
+margin-bottom:10px;
+}
+.ايقونات_التذييل a{
+color:white;
+font-size:34px;
+margin:0 12px;
+transition:0.3s;
+}
+.ايقونات_التذييل a:hover{
+transform:scale(1.2);
+}
+</style>
+</head>
+<body>
+<header>
+<h1>لوفينغ هومز (Loving Homes)</h1>
+<p>المكان الأمثل لراحة وصحة كلبك</p>
+<a href="index1.html">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\شعاري.png"
+alt="شعار"
+style="width:70px;position:absolute;right:20px;top:5px;cursor:pointer;"
+title="شعاري">
+</a>
+<div style="margin-top:10px;">
+<button id="zoom200">200% تكبير</button>
+<button id="zoom150">150% تكبير</button>
+<button id="zoom100">100% افتراضي</button>
+</div>
+</header>
+<nav>
+<a href="index1.html">الصفحة الرئيسية</a>
+<a href="rooms2.html">الغرف والمرافق الداخلية</a>
+<a href="spa3.html">صالة الحلاقة والمنتجع</a>
+<a href="Services4.html">الخدمات البيطرية والتوصيل</a>
+<a href="Pastures5.html">المراعي والأنشطة الخارجية</a>
+<a href="Packages6.html">الحزم المقدمة</a>
+<a href="Custompa7.html">الحزم المخصصة</a>
+<a href="Contact8.html">الاتصال والمساعدة</a>
+</nav>
+<div class="غلاف_المحتوى">
+<main class="حاوية">
+<h2>هل تحتاج إلى حزمة خاصة؟</h2>
+<div class="معلومات_مخصصة">
+<p>
+نحن نصمم الحزم بناءً على احتياجات أليفك الخاصة، سواء كانت إقامة طويلة أو نظاماً غذائياً معيناً أو تدريبات خاصة خلال فترة الإقامة.
+</p>
+</div>
+<button id="contactBtn" class="زر_اتصال">
+تواصل معنا الآن لتصميم حزمتك
+</button>
+</main>
+</div>
+<footer>
+<div class="ايقونات_التذييل">
+<a href="https://www.facebook.com/" target="_blank"><i class="fab fa-facebook"></i></a>
+<a href="https://www.instagram.com/" target="_blank"><i class="fab fa-instagram"></i></a>
+<a href="https://wa.me/962000000000" target="_blank"><i class="fab fa-whatsapp"></i></a>
+</div>
+<p>© 2026 جميع الحقوق محفوظة - لوفينغ هومز</p>
+</footer>
+<script>
+document.getElementById("zoom200").onclick=()=>document.body.style.zoom="200%";
+document.getElementById("zoom150").onclick=()=>document.body.style.zoom="150%";
+document.getElementById("zoom100").onclick=()=>document.body.style.zoom="100%";
+
+document.getElementById("contactBtn").onclick=()=>{
+window.location.href="Contact8.html";
+};
+
+</script>
+</body>
+</html>

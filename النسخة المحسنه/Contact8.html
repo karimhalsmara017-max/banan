@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>الاتصال والمساعدة - لوفينغ هومز</title>
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+<style>
+html,body{
+margin:0;
+padding:0;
+}
+
+body{
+font-family:'Segoe UI',Tahoma,sans-serif;
+background:#fdfaf5;
+color:#333;
+display:flex;
+flex-direction:column;
+min-height:100vh;
+}
+
+header{
+background:linear-gradient(135deg,#5d4037,#795548);
+color:white;
+text-align:center;
+padding:4px 10px;
+position:relative;
+margin:0;
+}
+
+header img{
+width:55px;
+position:absolute;
+right:15px;
+top:2px;
+cursor:pointer;
+}
+
+header h1{
+margin:0;
+font-size:22px;
+}
+
+header p{
+margin:2px 0;
+font-size:14px;
+}
+
+header button{
+margin:3px;
+padding:4px 8px;
+border:none;
+border-radius:8px;
+cursor:pointer;
+background:#ffffff;
+color:#5d4037;
+font-weight:bold;
+font-size:12px;
+}
+
+nav{
+background:linear-gradient(135deg,#5d4037,#795548);
+display:flex;
+flex-wrap:wrap;
+justify-content:center;
+padding:8px;
+gap:10px;
+}
+
+nav a{
+text-decoration:none;
+color:white;
+font-weight:bold;
+padding:5px 9px;
+border-radius:8px;
+transition:0.3s;
+font-size:14px;
+}
+
+nav a:hover{
+background:white;
+color:#5d4037;
+}
+
+main{
+flex:1;
+display:flex;
+justify-content:center;
+align-items:center;
+padding:20px;
+}
+
+.نموذج_التواصل{
+background:#ffffff;
+padding:30px;
+border-radius:20px;
+box-shadow:0 10px 30px rgba(0,0,0,0.1);
+width:100%;
+max-width:500px;
+}
+
+.نموذج_التواصل h2{
+text-align:center;
+color:#5d4037;
+margin-bottom:20px;
+}
+
+.نموذج_التواصل label{
+display:block;
+margin-bottom:5px;
+font-weight:bold;
+}
+
+.نموذج_التواصل input,
+.نموذج_التواصل textarea{
+width:100%;
+padding:12px;
+margin-bottom:15px;
+border-radius:10px;
+border:1px solid #ddd;
+background:#fafafa;
+}
+
+.نموذج_التواصل textarea{
+resize:none;
+}
+
+.نموذج_التواصل button{
+width:100%;
+padding:14px;
+border:none;
+border-radius:10px;
+background:linear-gradient(135deg,#25d366,#128c7e);
+color:white;
+font-size:18px;
+font-weight:bold;
+cursor:pointer;
+transition:0.3s;
+}
+
+.نموذج_التواصل button:hover{
+transform:scale(1.05);
+}
+
+/* رسالة النجاح */
+.رسالة_النجاح{
+display:none;
+background:#e8f5e9;
+color:#2e7d32;
+padding:15px;
+border-radius:10px;
+text-align:center;
+font-weight:bold;
+margin-top:15px;
+}
+
+footer{
+background:#5d4037;
+color:white;
+text-align:center;
+padding:15px;
+}
+
+.ايقونات_التذييل{
+margin-bottom:10px;
+}
+
+.ايقونات_التذييل a{
+color:white;
+margin:0 12px;
+font-size:32px;
+transition:0.3s;
+display:inline-block;
+}
+
+.ايقونات_التذييل a:hover{
+color:#25d366;
+transform:scale(1.3);
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<a href="index1.html">
+<img src="c:\Users\User\Desktop\بنان العماوي اخر تسليم مواقع UE02145 اخر شي\بنان العماوي موقع واثباتات\بنان العماوي الاصدار الثاني\النسخة المحسنه\صور\شعاري.png" alt="شعار" style="width:70px;position:absolute;right:20px;top:5px;cursor:pointer;" title="شعاري">
+</a>
+
+<h1>لوفينغ هومز (Loving Homes)</h1>
+<p>المكان الأمثل لراحة وصحة كلبك</p>
+
+<button id="zoom200">200% تكبير</button>
+<button id="zoom150">150% تكبير</button>
+<button id="zoom100">100% افتراضي</button>
+
+</header>
+
+<nav>
+<a href="index1.html">الصفحة الرئيسية</a>
+<a href="rooms2.html">الغرف والمرافق الداخلية</a>
+<a href="spa3.html">صالة الحلاقة والمنتجع</a>
+<a href="Services4.html">الخدمات البيطرية والتوصيل</a>
+<a href="Pastures5.html">المراعي والأنشطة الخارجية</a>
+<a href="Packages6.html">الحزم المقدمة</a>
+<a href="Custompa7.html">الحزم المخصصة</a>
+<a href="Contact8.html">الاتصال والمساعدة</a>
+</nav>
+
+<main>
+
+<section class="نموذج_التواصل">
+
+<h2>تواصل معنا</h2>
+
+<form id="contactForm">
+
+<label>الاسم الكامل</label>
+<input type="text" required>
+
+<label>البريد الإلكتروني</label>
+<input type="email" required>
+
+<label>رسالتك</label>
+<textarea rows="5" required></textarea>
+
+<button type="submit">إرسال</button>
+
+</form>
+
+<div class="رسالة_النجاح" id="successMessage">
+✅ تم الحجز بنجاح! سيتم التواصل معك قريباً.
+</div>
+
+</section>
+
+</main>
+
+<footer>
+
+<div class="ايقونات_التذييل">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-whatsapp"></i></a>
+</div>
+
+<p>© 2026 جميع الحقوق محفوظة - لوفينغ هومز</p>
+
+</footer>
+
+<script>
+
+document.getElementById("zoom200").onclick=()=>document.body.style.zoom="200%";
+document.getElementById("zoom150").onclick=()=>document.body.style.zoom="150%";
+document.getElementById("zoom100").onclick=()=>document.body.style.zoom="100%";
+
+document.getElementById("contactForm").addEventListener("submit",function(e){
+
+e.preventDefault();
+
+document.getElementById("successMessage").style.display="block";
+
+this.reset();
+
+});
+
+</script>
+
+</body>
+</html>
